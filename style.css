@@ -1,0 +1,67 @@
+body{
+    background-color: green;
+}
+
+img{
+    width: 250px;
+    height: 254px;
+
+}
+h1{
+    font-size: 20px;
+    font-family: sans-serif;
+}
+
+h2{
+    font-family: sans-serif;
+    font-size: 20px;
+
+}
+h3{
+    font-family: sans-serif;
+    font-size: 20px;
+}
+h4{
+    font-family: sans-serif;
+    font-size: 20px;
+}
+h5{
+    font-family: sans-serif;
+    font-size: 20px;
+
+}
+h6{
+    font-family: sans-serif;
+    font-size: 20px;
+}
+p{
+    width: 50%;
+}
+.para-one{
+    color: aqua;
+}
+.para-two{
+    color: red;
+}
+.para-three{
+    color: black;
+}
+.para-four{
+    color: purple;
+}
+.para-five{
+    color:pink;
+}
+.para-six{
+    color:maroon;
+}
+.para-seven{
+    color:blue;
+}
+.para-eight{
+    color:grey;
+}
+.para-nine{
+    color:white;
+}
+

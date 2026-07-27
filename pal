@@ -1,0 +1,25 @@
+Variables are container used to store values
+Datatypes are the values stored in the Variables
+Types of Datatypes
+primitive:store values directly to the Variables
+TYPES OF PRIMITIVE
+Strings:are used for letters and are represented with ""
+Integer:areused for numbers
+float: are used for decimals
+boolean:are used for True and False statement
+non primitive:are references or the stored values indirectly to the Variables
+TYPES OF NON-PRIMITIVE
+Lists
+Dictionaries
+tuple 
+
+
+4 methods of performing activities in a Lists
+append: It is used to add values in a Lists
+remove: It is used to remove values from the Lists
+sort: It is used to re-arrange values in a Lists
+reverse: used to reverse a List
+
+
+
+
