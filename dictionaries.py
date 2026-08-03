@@ -43,22 +43,38 @@
 # print(branch)
 # print(school)
 
-motorcycle={
-    "color": "black",
-    "name" : "bajaj",
-    "year" : 2015,
-    "owner" : "pelumi"
+# motorcycle={
+#     "color": "black",
+#     "name" : "bajaj",
+#     "year" : 2015,
+#     "owner" : "pelumi"
+# }
+# print(motorcycle)
+# print(motorcycle["name"])
+# print(motorcycle["color"])
+# print(motorcycle["year"])
+# sailor=(motorcycle["tyres"])=2
+# print(sailor)
+
+# print(motorcycle)
+
+
+
+
+
+
+
+day= {
+    "monday": 1,
+    "tuesday": 2,
+    "wednesday": 3,
+
 }
-print(motorcycle)
-print(motorcycle["name"])
-print(motorcycle["color"])
-print(motorcycle["year"])
-sailor=(motorcycle["tyres"])=2
-print(sailor)
-
-print(motorcycle)
-
-
-
-
+# print(day)
+# print(day["monday"])
+# print(day["tuesday"])
+# print(day["wednesday"])
+add=(day["thurdays"])=4
+print(add)
+print(day)
 

@@ -1,4 +1,4 @@
-Emmanuel= [1,2,3,4,5,6]
+# Emmanuel= [1,2,3,4,5,6]
 # print(Emmanuel[5])
 # print(Emmanuel.append(3.5))
 # print(Emmanuel)
@@ -50,7 +50,7 @@ Emmanuel= [1,2,3,4,5,6]
 
 
 
-name=[1,2,3,4,5,6,17,20,7]
+# name=[1,2,3,4,5,6,17,20,7]
 # print(name.append(9))
 # print(name)
 
@@ -60,7 +60,39 @@ name=[1,2,3,4,5,6,17,20,7]
 # print(name.sort())
 # print(name)
 
-print(name.reverse())
-print(name)
+# print(name.reverse())
+# print(name)
 
 
+# Dee=["Ball",2,"dog"]
+# # print(Dee[1])
+# print(Dee.append("biro"))
+# print(Dee)
+
+# print(Dee.remove("Ball"))
+# print(Dee)
+
+
+Black=[1,2,5,7,4,3,9,8]
+# print(Black.sort())
+# print(Black)
+
+print(Black.reverse())
+print(Black)
+
+
+
+
+
+
+
+blue=["gabriel","saliba","jesus","raya","saka"]
+# print(blue.append("rice"))
+# print(blue)
+# print(blue[3])
+# print(blue.remove("saliba"))
+# print(blue)
+
+
+age=(input("Enter age"))
+print(age)

@@ -61,4 +61,39 @@
 # except:
 #     print("code is not logic")
 
-   
+# try:
+#     w="read"
+#     print(e)
+# except:
+#     print("wrong number")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+try:
+    
+    file= open("object.txt")
+    try:
+        file.write("I am fine")
+    except:
+        print("file is unavailable")
+    finally:
+        file.close()
+except:
+    print("file is corrupted")
